@@ -2,18 +2,18 @@
   <img src="./img.png" alt="Project Banner" width="100%">
 </p>
 
-# [Project Name] 🎯
+# EduElect 🎯
 
 ## Basic Details
 
-### Team Name: [Name]
+### Team Name: Anagha SS
 
 ### Team Members
-- Member 1: [Name] - [College]
-- Member 2: [Name] - [College]
+- Member 1: Anagha SS - LBSITW
+- Member 2: Aaysha NJ - LBSITW
 
 ### Hosted Project Link
-[mention your project hosted link here]
+https://fuchsia-bren-69.tiiny.site/
 
 ### Project Description
 [2-3 lines about what your project does]
